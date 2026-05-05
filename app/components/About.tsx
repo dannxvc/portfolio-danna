@@ -1,3 +1,4 @@
+import Image from "next/image";
 import SectionLabel from "./SectionLabel";
 
 const stats = [
@@ -21,9 +22,7 @@ export default function About() {
           <div className="relative flex justify-center lg:justify-start">
             <div className="relative w-72 h-72">
               <div className="w-full h-full rounded-3xl bg-gradient-to-br from-violet-600/25 via-violet-900/10 to-zinc-900 border border-zinc-800 flex items-center justify-center">
-                <span className="text-7xl font-bold text-violet-400/40 select-none font-mono">
-                  DV
-                </span>
+                <Image src="/img/pfp.jpg" alt="Danna Vila" width={288} height={288} />
               </div>
               <div className="absolute -bottom-3 -right-3 w-32 h-32 border-r-2 border-b-2 border-violet-500/25 rounded-br-3xl" />
               <div className="absolute -top-3 -left-3 w-32 h-32 border-l-2 border-t-2 border-violet-500/25 rounded-tl-3xl" />
